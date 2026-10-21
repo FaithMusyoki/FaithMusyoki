@@ -1,4 +1,4 @@
-# Hi there, I'm Faith Musyoki! 👋
+# Hi there, I'm Faith Musyoki! 
 
 ## Data Scientist | Data Analyst | Business Intelligence
 
@@ -6,9 +6,9 @@ I'm passionate about transforming raw data into meaningful insights that drive b
 
 ---
 
-## 🚀 Currently Building
+## Currently Building
 
-📊 A professional end-to-end Data Analytics & Data Science Portfolio.
+ A professional end-to-end Data Analytics & Data Science Portfolio.
 
 I'm currently building a fictional business ecosystem called **DailyPulse Media**, where I develop real-world analytics projects including:
 
@@ -21,7 +21,7 @@ I'm currently building a fictional business ecosystem called **DailyPulse Media*
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - Python
 - SQL
@@ -37,7 +37,7 @@ I'm currently building a fictional business ecosystem called **DailyPulse Media*
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - Advanced Machine Learning
 - MLOps
@@ -46,10 +46,10 @@ I'm currently building a fictional business ecosystem called **DailyPulse Media*
 
 ---
 
-## 📫 Connect with Me
+##  Connect with Me
 
-- 💼 LinkedIn: www.linkedin.com/in/faith-musyoki-69b510355
-- 📧 Email: fmusyoki188@gmail.com
+-  LinkedIn: www.linkedin.com/in/faith-musyoki-69b510355
+-  Email: fmusyoki188@gmail.com
 
 ---
 
